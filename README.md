@@ -7,19 +7,19 @@
 
 - 🔭 I’m currently working in **C++**
 
-- 🌱 I’m currently learning **BS (ARTIFICIAL INTELLIGENCE)**
+- 🌱 I’m currently learning **BS (ARTIFICIAL INTELLIGENCE).**
 
-- 👯 I’m looking to collaborate on **anything**
+- 👯 I’m looking to collaborate on **anything.**
 
-- 🤝 I’m looking for help with **everything**
+- 🤝 I’m looking for help with **everything.**
 
 - 👨‍💻 All of my projects are available at [syedop677-stack](syedop677-stack)
 
-- 💬 Ask me about **MS OFFICE**
+- 💬 Ask me about **MS OFFICE.**
 
 - 📫 How to reach me **syedop677@gmail.com**
 
-- ⚡ Fun fact **I think i am very funny**
+- ⚡ Fun fact **I think i am very funny.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
