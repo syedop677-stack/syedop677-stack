@@ -1,5 +1,7 @@
-👋 Hi, I'm Syed Shah
-C++ & C Developer | AI Student | Creative Explorer
+<h1 align="center">Hi 👋, I'm Syed Shah</h1>
+<h3 align="center">WELCOME TO MY PROFILE....</h3>
+
+I am a **C++** & **C Developer** | **AI Student** | **Creative Explorer**
 
 I'm a passionate learner exploring the world of programming, software development, and artificial intelligence. I enjoy building things, experimenting with new technologies, and turning ideas into reality.
 
@@ -20,37 +22,35 @@ I'm a passionate learner exploring the world of programming, software developmen
 
 -💻 Tech **Stack & Tools**
 
-Languages & Development
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
 
-!C !C++ !Raylib
 
-Tools & Technologies
 
-!Git !GitHub !VS Code
+<h3 align="left">Creative Tools:</h3>
 
-Creative Tools
+![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 
-!Photoshop !Illustrator !Lightroom !Premiere Pro
 
-🎯 Currently Exploring
-C and C++ programming
+<h3 align="left">🎯 Currently Exploring</h3>
+
+**C** and **C++** programming
 Game development with Raylib
 Data Structures and Algorithms
 Object-Oriented Programming
 Artificial Intelligence & Machine Learning
 Problem Solving
-🌐 Let's Connect
+
+<h3 align="left">🌐 Let's Connect</h3>
+
 
 I'm always happy to connect with developers, exchange ideas, and collaborate on interesting projects.
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/realsyed1) 
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/realsyed2)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](milto:syedop677@gmail.com) 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/syedop677-stack)
+![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/realsyed1) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/realsyed1) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@realsyed2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syedop677@gmail.com) 
 
-📧 Email: syedop677@gmail.com
 
-💭 A Little Reminder
+
+ <h3 align="left">💭 A Little Reminder</h3>  
 "Every expert was once a beginner. Keep learning, keep building, and never stop exploring."
 
 Thanks for visiting my profile! ⭐
