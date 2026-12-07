@@ -1,11 +1,7 @@
 <h1 align="center">Hi 👋, I'm Syed Shah</h1>
 <h3 align="center">WELCOME TO MY PROFILE....</h3>
 
-[![](https://komarev.com/ghpvc/?username=syedop677-stack&icon=0&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=syedop677-stack&label=Profile%20views&color=0e75b6&style=flat" alt="syedop677-stack" /> </p>
 
 I am a **C++** & **C Developer** | **AI Student** | **Creative Explorer**
 
