@@ -53,6 +53,21 @@ I'm always happy to connect with developers, exchange ideas, and collaborate on 
 
 
  <h3 align="left">💭 A Little Reminder</h3>  
-"Every expert was once a beginner. Keep learning, keep building, and never stop exploring."
 
-Thanks for visiting my profile! ⭐
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=FF00FF&center=true&vCenter=true&width=900&lines=Every+expert+was+once+a+beginner.;Keep+learning%2C+keep+building%2C;and+never+stop+exploring." alt="Developer Motivation" />
+
+</div>
+
+<div align="center">
+
+💜 Keep Learning • Keep Building • Keep Exploring
+
+!Theme
+
+</div>
+
+
+
+<h2 align="center">Thanks for visiting my profile! ⭐</h2>
