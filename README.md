@@ -3,15 +3,22 @@ C++ & C Developer | AI Student | Creative Explorer
 
 I'm a passionate learner exploring the world of programming, software development, and artificial intelligence. I enjoy building things, experimenting with new technologies, and turning ideas into reality.
 
-🚀 About Me
-🎓 Currently pursuing a BS in Artificial Intelligence
-💻 Learning C, C++, and Raylib
-🎮 Interested in game development and creative programming
-🤖 Exploring Artificial Intelligence and Machine Learning
-🛠️ Working with Git, GitHub, and Visual Studio Code
-🤝 Open to collaborations, projects, and learning opportunities
-📚 Always curious about new technologies
-💻 Tech Stack & Tools
+-🚀 About Me
+-🎓 Currently pursuing a **BS in Artificial Intelligence**
+
+-💻 Learning **C, C++, and Raylib**
+
+-🎮 Interested in **game** development and creative programming
+
+-🤖 Exploring **Artificial Intelligence and Machine Learning**
+
+-🛠️ Working with **Git, GitHub, and Visual Studio Code**
+
+-🤝 Open to **collaborations, projects, and learning opportunities**
+
+-📚 Always curious about **new technologies**
+
+-💻 Tech **Stack & Tools**
 
 Languages & Development
 
